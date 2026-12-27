@@ -1,0 +1,318 @@
+{
+  "invoice_number": "INV-LONG-60",
+  "issue_date": "2026-12-01",
+  "due_date": "2027-01-15",
+  "currency": "USD",
+  "seller": {
+    "name": "Long Ledger Inc."
+  },
+  "buyer": {
+    "name": "Many Things Ltd."
+  },
+  "items": [
+    {
+      "description": "Line item 1",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 2",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 3",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 4",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 5",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 6",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 7",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 8",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 9",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 10 with a much longer description that has to wrap onto more than one line inside the description column of the table",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 11",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 12",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 13",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 14",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 15",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 16",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 17",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 18",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 19",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 20 with a much longer description that has to wrap onto more than one line inside the description column of the table",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 21",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 22",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 23",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 24",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 25",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 26",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 27",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 28",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 29",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 30 with a much longer description that has to wrap onto more than one line inside the description column of the table",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 31",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 32",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 33",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 34",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 35",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 36",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 37",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 38",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 39",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 40 with a much longer description that has to wrap onto more than one line inside the description column of the table",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 41",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 42",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 43",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 44",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 45",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 46",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 47",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 48",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 49",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 50 with a much longer description that has to wrap onto more than one line inside the description column of the table",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 51",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 52",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 53",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 54",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 55",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 56",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 57",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 58",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 59",
+      "quantity": 1,
+      "unit_price": "10.00"
+    },
+    {
+      "description": "Line item 60 with a much longer description that has to wrap onto more than one line inside the description column of the table",
+      "quantity": 1,
+      "unit_price": "10.00"
+    }
+  ],
+  "tax": {
+    "rate": 5
+  },
+  "notes": "Sixty items, so this invoice runs over more than one page."
+}

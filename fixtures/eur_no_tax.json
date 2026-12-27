@@ -1,0 +1,13 @@
+{
+  "invoice_number": "2026-0042",
+  "issue_date": "2026-11-15",
+  "due_date": "2026-12-15",
+  "currency": "EUR",
+  "page_size": "A4",
+  "seller": { "name": "Müller Übersetzungen", "address": ["Hauptstraße 5", "10115 Berlin"] },
+  "buyer": { "name": "Café Olé GmbH", "address": ["Königsallee 1", "40212 Düsseldorf"] },
+  "items": [
+    { "description": "Translation, per word", "quantity": 1250, "unit_price": 0.12 },
+    { "description": "Proofreading (hours)", "quantity": 2.25, "unit_price": 45.50 }
+  ]
+}

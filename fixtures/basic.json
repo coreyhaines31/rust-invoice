@@ -1,0 +1,24 @@
+{
+  "invoice_number": "INV-1001",
+  "issue_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "currency": "USD",
+  "seller": {
+    "name": "Northwind Studio LLC",
+    "address": ["100 Market Street, Suite 4", "San Francisco, CA 94105"],
+    "email": "billing@northwind.example",
+    "tax_id": "12-3456789"
+  },
+  "buyer": {
+    "name": "Contoso Coffee Co.",
+    "address": "22 Bean Avenue\nPortland, OR 97201",
+    "email": "ap@contoso.example"
+  },
+  "items": [
+    { "description": "Website redesign", "quantity": 1, "unit_price": 2500.00 },
+    { "description": "Hosting (monthly)", "quantity": 12, "unit_price": "19.99" },
+    { "description": "Consulting hours", "quantity": 7.5, "unit_price": 150 }
+  ],
+  "tax": { "label": "Sales tax", "rate": 8.25 },
+  "notes": "Payment by bank transfer within 30 days.\nThank you for your business!"
+}
