@@ -1,0 +1,23 @@
+{
+  "invoice_number": "JP-7",
+  "issue_date": "2026-10-01",
+  "due_date": "2026-02-30",
+  "currency": "JPY",
+  "seller": {
+    "name": "Sakura Design"
+  },
+  "buyer": {
+    "name": "Fuji Tea Shop"
+  },
+  "items": [
+    {
+      "description": "Design work",
+      "quantity": 3,
+      "unit_price": 33333
+    }
+  ],
+  "tax": {
+    "label": "Consumption tax",
+    "rate": 10
+  }
+}

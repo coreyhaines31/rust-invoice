@@ -2,3 +2,4 @@
 
 pub mod json;
 pub mod money;
+pub mod model;
