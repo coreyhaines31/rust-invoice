@@ -4,6 +4,7 @@
 //! exact decimal arithmetic; [`render_pdf`] lays the invoice out and returns
 //! the bytes of a PDF that uses only the standard Helvetica fonts.
 
+pub mod cli;
 pub mod json;
 pub mod model;
 pub mod money;
