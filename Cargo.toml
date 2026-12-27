@@ -1,0 +1,21 @@
+[package]
+name = "rust-invoice"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Turns an invoice written as JSON into a clean, printable PDF"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-invoice"
+readme = "README.md"
+keywords = ["invoice", "pdf", "cli"]
+categories = ["command-line-utilities"]
+
+[lib]
+name = "invoice"
+path = "src/lib.rs"
+
+[dependencies]
+
+[profile.release]
+codegen-units = 1
+lto = true
